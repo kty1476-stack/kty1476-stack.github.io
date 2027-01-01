@@ -5,7 +5,7 @@ order: 1
 permalink: /region-guide/
 ---
 
-여행지나 약속 장소 근처에 방송에 나온 식당이 있는지 지역으로 찾아보세요. 2027년 1월 1일까지 소개한 315곳을 시·도와 시·군·구로 나눴습니다. 위치를 눈으로 보고 싶다면 [맛집 지도]({{ '/food-map/' | relative_url }})가 편합니다.
+여행지나 약속 장소 근처에 방송에 나온 식당이 있는지 지역으로 찾아보세요. 2027년 1월 1일까지 소개한 316곳을 시·도와 시·군·구로 나눴습니다. 위치를 눈으로 보고 싶다면 [맛집 지도]({{ '/food-map/' | relative_url }})가 편합니다.
 
 방송 이후 이전하거나 문을 닫은 곳이 있을 수 있습니다. 출발 전에 매장이나 지도 앱에서 영업 여부를 확인해 주세요.
 
@@ -439,7 +439,7 @@ permalink: /region-guide/
 - [북어탕과 황태구이를 함께, 대전 서울북어전문]({{ '/posts/jeon-plan4-2-seoul-bugeo/' | relative_url }}) · 전현무계획
 - [대파와 감자를 곁들인 닭볶음탕, 대전 오류동 한영식당]({{ '/posts/jeon-plan4-2-hanyeong-chicken/' | relative_url }}) · 전현무계획
 
-## 충북 (5곳)
+## 충북 (6곳)
 
 ### 충북 영동군
 
@@ -453,6 +453,7 @@ permalink: /region-guide/
 
 ### 충북 제천시
 
+- [제천 빵집 부성당, 블루베리 식빵과 누룽지 소금빵]({{ '/posts/jecheon-buseongdang-bakery/' | relative_url }}) · 발로뛴 맛집(직접 방문)
 - [월악산 캠핑 둘째 날 아침, 제천 옥전만두국 고기김치떡만두국]({{ '/posts/jecheon-okjeon-mandu/' | relative_url }}) · 발로뛴 맛집(직접 방문)
 
 ## 충남 (9곳)
