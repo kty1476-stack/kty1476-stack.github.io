@@ -3,6 +3,7 @@ layout: post
 title: "[정부지원금] 2027년 장애인스포츠강좌이용권, 월 11만원 한도와 신청 기간"
 date: 2026-11-09 08:10:18 +0900
 categories: [정부지원금]
+apply_end: 2026-11-27
 tags: [정부지원금]
 image:
   path: /assets/img/posts/thumb-disabled-sports-voucher-2027-application-20261109-v1.png

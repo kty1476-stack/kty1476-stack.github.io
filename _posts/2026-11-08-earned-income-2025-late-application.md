@@ -3,6 +3,7 @@ layout: post
 title: "[정부지원금] 2025년 소득분 근로장려금 기한 후 신청, 12월 1일까지 확인해요"
 date: 2026-11-08 08:12:40 +0900
 categories: [정부지원금]
+apply_end: 2026-12-01
 tags: [정부지원금]
 image:
   path: /assets/img/posts/thumb-earned-income-2025-late-application-20261108-v1.png

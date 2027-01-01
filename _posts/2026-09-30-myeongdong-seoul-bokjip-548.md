@@ -3,6 +3,8 @@ layout: "post"
 title: "[맛있는 녀석들] 숯불로 만나는 참복, 명동 서울복집"
 date: "2026-09-30 08:14:09 +0900"
 categories: ["맛있는녀석들"]
+noindex: true
+sitemap: false
 tags: ["맛있는녀석들"]
 image: {"path": "/assets/img/posts/thumb-myeongdong-seoul-bokjip-548-20260930-clean-20261002.png", "alt": "[맛있는 녀석들] 숯불로 만나는 참복, 명동 서울복집 — 실제 매장·기관 사진이 아닌 메뉴·주제 예시"}
 ---

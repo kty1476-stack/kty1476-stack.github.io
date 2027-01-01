@@ -3,6 +3,8 @@ layout: post
 title: "[전현무계획] 소금구이와 석쇠불고기, 김천 황가네석쇠불고기"
 date: 2026-11-20 08:08:15 +0900
 categories: [전현무계획]
+noindex: true
+sitemap: false
 tags: [전현무계획]
 image:
   path: /assets/img/posts/thumb-jeon-plan3-30-hwanggane-gimcheon-20261120-v1.png

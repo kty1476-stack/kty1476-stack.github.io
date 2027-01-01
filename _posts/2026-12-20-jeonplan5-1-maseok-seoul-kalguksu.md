@@ -3,6 +3,8 @@ layout: post
 title: "[전현무계획] 사골 칼국수 면을 낙지볶음에 비벼 먹는 마석 한 끼, 남양주 서울칼국수"
 date: 2026-12-20 08:07:46 +0900
 categories: [전현무계획]
+noindex: true
+sitemap: false
 tags: [전현무계획]
 image:
   path: /assets/img/posts/thumb-jeonplan5-1-maseok-seoul-kalguksu-20261220-v1.png

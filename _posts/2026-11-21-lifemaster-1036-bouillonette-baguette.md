@@ -3,6 +3,8 @@ layout: post
 title: "[생활의달인] 바게트로 고르는 식사, 서울 금호동 부요네뜨"
 date: 2026-11-21 08:09:38 +0900
 categories: [생활의달인]
+noindex: true
+sitemap: false
 tags: [생활의달인]
 image:
   path: /assets/img/posts/thumb-lifemaster-1036-bouillonette-baguette-20261121-v1.png

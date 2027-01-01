@@ -3,6 +3,8 @@ layout: "post"
 title: "[생활의 달인] 잣쑥떡과 씨앗약식을 살펴보는 떡집, 서울 사당동 방배중앙떡방"
 date: "2026-10-17 08:10:09 +0900"
 categories: ["생활의달인"]
+noindex: true
+sitemap: false
 tags: ["생활의달인"]
 image: {"path": "/assets/img/posts/thumb-lifemaster-1039-bangbae-rice-cake-20261017-v1.png", "alt": "잣을 곁들인 쑥떡과 씨앗약식"}
 ---

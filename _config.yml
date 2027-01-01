@@ -21,17 +21,14 @@ timezone: Asia/Seoul
 title: 오늘의 맛집·생활정보 # the main title
 tagline: 방송 맛집 정보와 놓치기 아까운 생활 정보를 전해드려요 # it will display as the subtitle
 description: >- # used by seo meta and the atom feed
-  A minimal, responsive and feature-rich Jekyll theme for technical writing.
+  전현무계획·생활의 달인·맛있는 녀석들에 나온 식당의 위치와 메뉴, 정부지원금 신청 대상과 기한을 출처와 함께 정리합니다.
 
 # Fill in the protocol & hostname for your site.
 # E.g. 'https://username.github.io', note that it does not end with a '/'.
 url: "https://kty1476-stack.github.io"
 
 github:
-  username: github_username # change to your GitHub username
-
-twitter:
-  username: twitter_username # change to your Twitter username
+  username: kty1476-stack # change to your GitHub username
 
 social:
   # Change to your full name.
@@ -41,8 +38,7 @@ social:
   fediverse_handle: # fill in your fediverse handle. E.g. "@username@domain.com"
   links:
     # The first element serves as the copyright owner's link
-    - https://twitter.com/username # change to your Twitter homepage
-    - https://github.com/username # change to your GitHub homepage
+    - https://kty1476-stack.github.io/about/
     # Uncomment below to add more social links
     # - https://www.facebook.com/username
     # - https://www.linkedin.com/in/username

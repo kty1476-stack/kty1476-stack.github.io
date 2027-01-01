@@ -3,6 +3,8 @@ layout: post
 title: "[전현무계획] 장칼국수와 콩나물밥, 강릉 금학칼국수"
 date: 2026-11-16 08:08:37 +0900
 categories: [전현무계획]
+noindex: true
+sitemap: false
 tags: [전현무계획]
 image:
   path: /assets/img/posts/thumb-jeon-plan3-32-geumhak-noodles-20261116-v1.png

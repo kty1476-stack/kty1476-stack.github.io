@@ -3,6 +3,8 @@ layout: "post"
 title: "[맛있는 녀석들] 통갈매기살 뒤에 백합칼국수를 주문하는 이유, 안산 김종우갈백집"
 date: "2026-11-07 08:09:49 +0900"
 categories: ["맛있는녀석들"]
+noindex: true
+sitemap: false
 tags: ["맛있는녀석들"]
 image: {"path": "/assets/img/posts/thumb-tasty-guys-503-kimjongwoo-galbaek-20261107-v1.png", "alt": "불판에 구운 갈매기살과 조개가 담긴 칼국수"}
 ---

@@ -3,6 +3,8 @@ layout: "post"
 title: "[전현무계획] 닭과 꽃게를 한 냄비에, 서울 자양동 동대문곱창"
 date: "2026-10-29 08:17:47 +0900"
 categories: ["전현무계획"]
+noindex: true
+sitemap: false
 tags: ["전현무계획"]
 image: {"path": "/assets/img/posts/thumb-jeonhyunmoo-36-dongdaemun-chicken-crab-20261029-v1.png", "alt": "닭과 꽃게를 넣고 끓이는 붉은 국물의 한 냄비"}
 ---

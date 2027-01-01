@@ -3,6 +3,8 @@ layout: "post"
 title: "[전현무계획] 손만두에 들기름막국수를 곁들이는 청라 한 끼, 인천 강선생의냉면막국수"
 date: "2026-11-07 08:09:49 +0900"
 categories: ["전현무계획"]
+noindex: true
+sitemap: false
 tags: ["전현무계획"]
 image: {"path": "/assets/img/posts/thumb-jeonhyunmoo4-19-gangseonsaeng-makguksu-20261107-v1.png", "alt": "찜기에 담긴 손만두와 들기름막국수"}
 ---

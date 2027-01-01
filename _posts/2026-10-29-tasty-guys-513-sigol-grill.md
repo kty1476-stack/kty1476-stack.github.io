@@ -3,6 +3,8 @@ layout: "post"
 title: "[맛있는녀석들] 연탄불고기와 밥을 함께, 서울 정릉 시골집연탄석쇠구이"
 date: "2026-10-29 08:17:47 +0900"
 categories: ["맛있는녀석들"]
+noindex: true
+sitemap: false
 tags: ["맛있는녀석들"]
 image: {"path": "/assets/img/posts/thumb-tasty-guys-513-sigol-grill-20261029-v1.png", "alt": "연탄에 구운 돼지고기와 쌈채소를 곁들인 한 상"}
 ---

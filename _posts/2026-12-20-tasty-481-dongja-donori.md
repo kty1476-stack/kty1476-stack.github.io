@@ -3,6 +3,8 @@ layout: post
 title: "[맛있는녀석들] 훈제오리를 샤브로 먹고 칼국수까지, 서울 돈오리"
 date: 2026-12-20 08:07:46 +0900
 categories: [맛있는녀석들]
+noindex: true
+sitemap: false
 tags: [맛있는녀석들]
 image:
   path: /assets/img/posts/thumb-tasty-481-dongja-donori-20261220-v1.png

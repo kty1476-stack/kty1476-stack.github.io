@@ -3,6 +3,8 @@ layout: "post"
 title: "[전현무계획] 매콤한 한치회에 따뜻한 알탕, 파주 원조한치회"
 date: "2026-11-01 08:10:39 +0900"
 categories: ["전현무계획"]
+noindex: true
+sitemap: false
 tags: ["전현무계획"]
 image: {"path": "/assets/img/posts/thumb-jeonhyunmoo4-18-wonjo-hanchi-20261101-v1.png", "alt": "채소를 곁들인 한치회와 따뜻한 알탕"}
 ---

@@ -3,6 +3,8 @@ layout: post
 title: "[생활의달인] 범벅 시루떡과 설기를 구분해 고르는 법, 서울 시루원"
 date: 2026-12-21 08:05:19 +0900
 categories: [생활의달인]
+noindex: true
+sitemap: false
 tags: [생활의달인]
 image:
   path: /assets/img/posts/thumb-lifemaster-1028-junghwa-siruwon-20261221-v1.png

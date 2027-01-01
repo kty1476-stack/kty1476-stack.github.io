@@ -3,6 +3,8 @@ layout: "post"
 title: "[맛있는녀석들] 한 냄비로 나누는 닭내장탕, 서울 왕십리닭내장탕집"
 date: "2026-11-03 08:13:52 +0900"
 categories: ["맛있는녀석들"]
+noindex: true
+sitemap: false
 tags: ["맛있는녀석들"]
 image: {"path": "/assets/img/posts/thumb-tasty-guys-508-wangsimni-chicken-offal-20261103-v1.png", "alt": "채소와 닭내장을 넣고 끓인 붉은 국물의 닭내장탕"}
 ---

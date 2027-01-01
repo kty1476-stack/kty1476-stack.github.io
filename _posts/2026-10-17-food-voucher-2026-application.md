@@ -3,6 +3,7 @@ layout: "post"
 title: "[정부지원금] 농식품바우처, 2026년 신청 대상과 가구별 지원액"
 date: "2026-10-17 08:10:09 +0900"
 categories: ["정부지원금"]
+apply_end: 2026-12-11
 tags: ["정부지원금"]
 image: {"path": "/assets/img/posts/thumb-food-voucher-2026-application-20261017-v1.png", "alt": "장바구니에 담긴 신선한 채소와 과일, 우유와 달걀"}
 ---

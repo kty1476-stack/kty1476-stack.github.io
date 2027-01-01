@@ -3,6 +3,8 @@ layout: "post"
 title: "[전현무계획] 북어탕과 황태구이를 함께, 대전 서울북어전문"
 date: "2026-10-21 08:54:53 +0900"
 categories: ["전현무계획"]
+noindex: true
+sitemap: false
 tags: ["전현무계획"]
 image: {"path": "/assets/img/posts/thumb-jeon-plan4-2-seoul-bugeo-20261021-v1.png", "alt": "맑은 국물에 황태 살을 담은 북어탕"}
 ---

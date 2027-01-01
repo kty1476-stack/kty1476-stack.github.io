@@ -3,6 +3,8 @@ layout: post
 title: "[전현무계획] 메밀묵채와 정구지찌짐을 함께, 대구 달서구 할매묵집"
 date: 2026-11-12 09:00:32 +0900
 categories: [전현무계획]
+noindex: true
+sitemap: false
 tags: [전현무계획]
 image:
   path: /assets/img/posts/thumb-jeonplan-2-32-halmae-buckwheat-20261112-v1.png

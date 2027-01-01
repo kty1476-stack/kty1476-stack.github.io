@@ -3,6 +3,8 @@ layout: post
 title: "[생활의달인] 바게트로 고르는 식사빵, 서울 영등포 이봄"
 date: 2026-11-20 08:08:15 +0900
 categories: [생활의달인]
+noindex: true
+sitemap: false
 tags: [생활의달인]
 image:
   path: /assets/img/posts/thumb-lifemaster-1036-ebom-yeongdeungpo-20261120-v1.png

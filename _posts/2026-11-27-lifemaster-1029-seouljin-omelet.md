@@ -3,6 +3,8 @@ layout: post
 title: "[생활의달인] 김치찌개 곁에 놓인 계란말이, 서울 마포 서울진"
 date: 2026-11-27 08:31:00 +0900
 categories: [생활의달인]
+noindex: true
+sitemap: false
 tags: [생활의달인]
 image:
   path: /assets/img/posts/thumb-lifemaster-1029-seouljin-omelet-20261127-v1.png

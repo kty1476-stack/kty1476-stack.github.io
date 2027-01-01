@@ -3,6 +3,8 @@ layout: "post"
 title: "[생활의 달인] 밥알을 살린 찹쌀떡, 속초 육구방앗간"
 date: "2026-10-02 08:16:36 +0900"
 categories: ["생활의달인"]
+noindex: true
+sitemap: false
 tags: ["생활의달인"]
 image: {"path": "/assets/img/posts/thumb-saenghwalui-dalin-yukgu-bangatgan-20261002-clean-20261002.png", "alt": "[생활의 달인] 밥알을 살린 찹쌀떡, 속초 육구방앗간 — 실제 매장 촬영 사진이 아닌 메뉴 예시"}
 ---

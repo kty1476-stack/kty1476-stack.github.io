@@ -3,6 +3,8 @@ layout: post
 title: "[전현무계획] 도가니와 스지를 살펴보는 한 그릇, 서울 종로 대성집"
 date: 2026-11-26 08:27:46 +0900
 categories: [전현무계획]
+noindex: true
+sitemap: false
 tags: [전현무계획]
 image:
   path: /assets/img/posts/thumb-jeonplan3-27-daesungjip-20261126-v1.png

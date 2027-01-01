@@ -3,6 +3,8 @@ layout: "post"
 title: "[맛있는녀석들] 얇은 고기와 곁들임을 고르는 저녁, 서울 방이동 로스로스"
 date: "2026-10-26 08:11:13 +0900"
 categories: ["맛있는녀석들"]
+noindex: true
+sitemap: false
 tags: ["맛있는녀석들"]
 image: {"path": "/assets/img/posts/thumb-tasty-515-rosros-sliced-pork-20261026-v1.png", "alt": "불판 위에 얇게 펼쳐 구운 돼지고기"}
 ---

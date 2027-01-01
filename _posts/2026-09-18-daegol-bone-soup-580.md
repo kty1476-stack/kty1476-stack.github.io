@@ -3,6 +3,8 @@ layout: "post"
 title: "[맛있는 녀석들] 맑은 백탕 한 그릇, 서울 강남 대골뼈국"
 date: "2026-09-18 08:44:56 +0900"
 categories: ["맛있는녀석들"]
+noindex: true
+sitemap: false
 tags: ["맛있는녀석들"]
 image: {"path": "/assets/img/posts/thumb-daegol-bone-soup-580-20260918-clean-20261002.png", "alt": "[맛있는 녀석들] 맑은 백탕 한 그릇, 서울 강남 대골뼈국 — 실제 매장 사진이 아닌 메뉴·주제 예시"}
 summary: "580회에 소개된 강남 대골뼈국의 백탕과 감자탕. 위치, 공개 메뉴 가격, 방문 전 확인 사항을 정리했어요."

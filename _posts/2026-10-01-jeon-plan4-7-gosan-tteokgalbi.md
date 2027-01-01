@@ -3,6 +3,8 @@ layout: "post"
 title: "[전현무계획] 소와 돼지 떡갈비를 비교하는 한 끼, 의정부 고산떡갈비"
 date: "2026-10-01 08:15:23 +0900"
 categories: ["전현무계획"]
+noindex: true
+sitemap: false
 tags: ["전현무계획"]
 image: {"path": "/assets/img/posts/thumb-jeon-plan4-7-gosan-tteokgalbi-20261001-clean-20261002.png", "alt": "[전현무계획] 소와 돼지 떡갈비를 비교하는 한 끼, 의정부 고산떡갈비 — 실제 매장·기관 사진이 아닌 메뉴·주제 예시"}
 ---

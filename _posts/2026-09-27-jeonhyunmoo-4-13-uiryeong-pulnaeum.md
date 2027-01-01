@@ -3,6 +3,8 @@ layout: "post"
 title: "[전현무계획] 따뜻한 국물로 만나는 의령 소바, 가례면 풀내음"
 date: "2026-09-27 08:14:15 +0900"
 categories: ["전현무계획"]
+noindex: true
+sitemap: false
 tags: ["전현무계획"]
 image: {"path": "/assets/img/posts/thumb-jeonhyunmoo-4-13-uiryeong-pulnaeum-20260927-clean-20261002.png", "alt": "[전현무계획] 따뜻한 국물로 만나는 의령 소바, 가례면 풀내음 — 실제 매장·기관 사진이 아닌 메뉴·주제 예시"}
 ---

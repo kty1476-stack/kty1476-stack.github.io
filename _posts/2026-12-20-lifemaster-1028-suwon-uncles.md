@@ -3,6 +3,8 @@ layout: post
 title: "[생활의달인] 반죽에 열세 가지 재료를 쓰는 도넛, 수원 엉클스도넛"
 date: 2026-12-20 08:07:46 +0900
 categories: [생활의달인]
+noindex: true
+sitemap: false
 tags: [생활의달인]
 image:
   path: /assets/img/posts/thumb-lifemaster-1028-suwon-uncles-20261220-v1.png

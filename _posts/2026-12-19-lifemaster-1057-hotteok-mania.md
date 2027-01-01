@@ -3,6 +3,8 @@ layout: post
 title: "[생활의달인] 반죽과 소를 숙성하는 찹쌀호떡, 서울 호떡매니아"
 date: 2026-12-19 08:06:17 +0900
 categories: [생활의달인]
+noindex: true
+sitemap: false
 tags: [생활의달인]
 image:
   path: /assets/img/posts/thumb-lifemaster-1057-hotteok-mania-20261219-v1.png

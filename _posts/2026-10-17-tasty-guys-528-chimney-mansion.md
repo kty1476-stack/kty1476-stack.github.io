@@ -3,6 +3,8 @@ layout: "post"
 title: "[맛있는 녀석들] 굴뚝빵과 아이스크림을 고르는 오후, 서울 서교동 침니맨션"
 date: "2026-10-17 08:10:09 +0900"
 categories: ["맛있는녀석들"]
+noindex: true
+sitemap: false
 tags: ["맛있는녀석들"]
 image: {"path": "/assets/img/posts/thumb-tasty-guys-528-chimney-mansion-20261017-v1.png", "alt": "굴뚝빵과 피스타치오 아이스크림"}
 ---

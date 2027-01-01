@@ -3,6 +3,8 @@ layout: post
 title: "[전현무계획] 밴댕이조림과 상추쌈, 보령 수정식당"
 date: 2026-11-21 08:09:38 +0900
 categories: [전현무계획]
+noindex: true
+sitemap: false
 tags: [전현무계획]
 image:
   path: /assets/img/posts/thumb-jeon-plan4-21-sujeong-bandaengi-20261121-v1.png

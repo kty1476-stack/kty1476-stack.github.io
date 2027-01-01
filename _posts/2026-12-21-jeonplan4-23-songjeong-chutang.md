@@ -3,6 +3,8 @@ layout: post
 title: "[전현무계획] 으깬 감자로 농도를 내고 면은 따로 삶는 강릉 송정추어탕칼국수"
 date: 2026-12-21 08:05:19 +0900
 categories: [전현무계획]
+noindex: true
+sitemap: false
 tags: [전현무계획]
 image:
   path: /assets/img/posts/thumb-jeonplan4-23-songjeong-chutang-20261221-v1.png

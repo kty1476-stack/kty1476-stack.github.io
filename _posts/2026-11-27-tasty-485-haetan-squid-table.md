@@ -3,6 +3,8 @@ layout: post
 title: "[맛있는녀석들] 돌판오징어와 수육의 조합, 서울 마곡 해탄 발산마곡본점"
 date: 2026-11-27 08:31:00 +0900
 categories: [맛있는녀석들]
+noindex: true
+sitemap: false
 tags: [맛있는녀석들]
 image:
   path: /assets/img/posts/thumb-tasty-485-haetan-squid-table-20261127-v1.png

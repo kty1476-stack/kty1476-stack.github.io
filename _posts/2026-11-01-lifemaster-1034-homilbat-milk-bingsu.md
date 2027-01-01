@@ -3,6 +3,8 @@ layout: "post"
 title: "[생활의달인] 우유 얼음과 팥으로 고르는 빙수, 신촌 호밀밭"
 date: "2026-11-01 08:10:39 +0900"
 categories: ["생활의달인"]
+noindex: true
+sitemap: false
 tags: ["생활의달인"]
 image: {"path": "/assets/img/posts/thumb-lifemaster-1034-homilbat-milk-bingsu-20261101-v1.png", "alt": "우유 빙수와 따로 담긴 팥이 놓인 디저트 상"}
 ---

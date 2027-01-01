@@ -3,6 +3,8 @@ layout: "post"
 title: "[맛있는 녀석들] 따뜻한 메밀우동과 김밥 한 끼, 인천 오목골 즉석메밀우동"
 date: "2026-10-30 08:11:50 +0900"
 categories: ["맛있는녀석들"]
+noindex: true
+sitemap: false
 tags: ["맛있는녀석들"]
 image: {"path": "/assets/img/posts/thumb-tasty-guys-512-omokgol-udon-20261030-v1.png", "alt": "메밀우동과 김밥을 곁들인 한 상"}
 ---

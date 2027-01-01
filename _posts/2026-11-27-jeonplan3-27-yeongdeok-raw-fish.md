@@ -3,6 +3,8 @@ layout: post
 title: "[전현무계획] 막회와 과메기를 고르는 한 상, 서울 충무로 영덕회식당"
 date: 2026-11-27 08:31:00 +0900
 categories: [전현무계획]
+noindex: true
+sitemap: false
 tags: [전현무계획]
 image:
   path: /assets/img/posts/thumb-jeonplan3-27-yeongdeok-raw-fish-20261127-v1.png

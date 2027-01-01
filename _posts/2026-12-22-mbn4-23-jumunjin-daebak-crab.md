@@ -3,6 +3,8 @@ layout: post
 title: "[전현무계획] 홍게찜에서 홍게라면까지, 강릉 주문진 대박식당"
 date: 2026-12-22 08:13:59 +0900
 categories: [전현무계획]
+noindex: true
+sitemap: false
 tags: [전현무계획]
 image:
   path: /assets/img/posts/thumb-mbn4-23-jumunjin-daebak-crab-20261222-v1.png

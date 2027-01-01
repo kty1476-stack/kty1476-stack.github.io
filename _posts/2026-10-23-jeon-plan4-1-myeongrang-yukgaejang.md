@@ -3,6 +3,8 @@ layout: "post"
 title: "[전현무계획] 대파와 양지로 채운 한 그릇, 대전 삼성동 명랑식당"
 date: "2026-10-23 08:28:37 +0900"
 categories: ["전현무계획"]
+noindex: true
+sitemap: false
 tags: ["전현무계획"]
 image: {"path": "/assets/img/posts/thumb-jeon-plan4-1-myeongrang-yukgaejang-20261023-v1.png", "alt": "대파와 양지가 넉넉하게 들어간 육개장"}
 ---

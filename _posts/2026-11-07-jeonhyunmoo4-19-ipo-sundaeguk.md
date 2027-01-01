@@ -3,6 +3,8 @@ layout: "post"
 title: "[전현무계획] 대파 얹은 순대국밥, 인천 용현동 이포순대국"
 date: "2026-11-07 08:09:49 +0900"
 categories: ["전현무계획"]
+noindex: true
+sitemap: false
 tags: ["전현무계획"]
 image: {"path": "/assets/img/posts/thumb-jeonhyunmoo4-19-ipo-sundaeguk-20261107-v1.png", "alt": "대파를 얹은 순대국밥과 곁들인 순대"}
 ---

@@ -3,6 +3,8 @@ layout: "post"
 title: "[생활의 달인] 모찌와 치즈케이크의 만남, 용산 왓어브레드"
 date: "2026-09-30 08:14:09 +0900"
 categories: ["생활의달인"]
+noindex: true
+sitemap: false
 tags: ["생활의달인"]
 image: {"path": "/assets/img/posts/thumb-yongsan-what-a-bread-1042-20260930-clean-20261002.png", "alt": "[생활의 달인] 모찌와 치즈케이크의 만남, 용산 왓어브레드 — 실제 매장·기관 사진이 아닌 메뉴·주제 예시"}
 ---

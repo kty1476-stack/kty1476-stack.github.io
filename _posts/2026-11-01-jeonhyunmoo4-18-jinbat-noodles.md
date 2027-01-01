@@ -3,6 +3,8 @@ layout: "post"
 title: "[전현무계획] 고명보다 육수에 집중하는 한 그릇, 일산 진밭국수 1호점"
 date: "2026-11-01 08:10:39 +0900"
 categories: ["전현무계획"]
+noindex: true
+sitemap: false
 tags: ["전현무계획"]
 image: {"path": "/assets/img/posts/thumb-jeonhyunmoo4-18-jinbat-noodles-20261101-v1.png", "alt": "유부와 대파를 올린 따뜻한 잔치국수"}
 ---

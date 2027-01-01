@@ -3,6 +3,8 @@ layout: post
 title: "[생활의 달인] 밥과 생선의 준비를 살펴보는 초밥, 서울 공릉동 대마에스시"
 date: 2026-11-10 08:40:49 +0900
 categories: [생활의달인]
+noindex: true
+sitemap: false
 tags: [생활의달인]
 image:
   path: /assets/img/posts/thumb-lifemaster-1054-daemae-sushi-20261110-v2.png

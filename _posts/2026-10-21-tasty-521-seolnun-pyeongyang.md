@@ -3,6 +3,8 @@ layout: "post"
 title: "[맛있는녀석들] 물냉면과 편육을 고르는 한 끼, 서울 서초 설눈"
 date: "2026-10-21 08:54:53 +0900"
 categories: ["맛있는녀석들"]
+noindex: true
+sitemap: false
 tags: ["맛있는녀석들"]
 image: {"path": "/assets/img/posts/thumb-tasty-521-seolnun-pyeongyang-20261021-v1.png", "alt": "맑은 육수에 고명을 올린 평양냉면"}
 ---

@@ -3,6 +3,8 @@ layout: post
 title: "[맛있는녀석들] 제육에 우렁쌈장을 곁들인 한 쌈, 인천 부평 오구당당 부평본점"
 date: 2026-12-22 08:13:59 +0900
 categories: [맛있는녀석들]
+noindex: true
+sitemap: false
 tags: [맛있는녀석들]
 image:
   path: /assets/img/posts/thumb-tasty-479-bupyeong-ogudangdang-20261222-v1.png

@@ -3,6 +3,8 @@ layout: post
 title: "[생활의달인] 사골과 채수를 섞은 국물에 손만두 한 접시, 서울 백세칼국수 마포본점"
 date: 2026-12-19 08:06:17 +0900
 categories: [생활의달인]
+noindex: true
+sitemap: false
 tags: [생활의달인]
 image:
   path: /assets/img/posts/thumb-lifemaster-1057-baekse-kalguksu-20261219-v1.png

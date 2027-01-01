@@ -3,6 +3,8 @@ layout: "post"
 title: "[생활의달인] 팥을 중심으로 고르는 빵 한 입, 서울 한남동 팥알로"
 date: "2026-10-26 08:11:13 +0900"
 categories: ["생활의달인"]
+noindex: true
+sitemap: false
 tags: ["생활의달인"]
 image: {"path": "/assets/img/posts/thumb-dalin-1033-patalo-red-bean-20261026-v1.png", "alt": "팥소가 보이는 단팥빵과 구운 빵 껍질"}
 ---

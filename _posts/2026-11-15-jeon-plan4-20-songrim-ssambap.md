@@ -3,6 +3,8 @@ layout: post
 title: "[전현무계획] 제육과 우렁쌈장의 조합, 서울 오장동 송림우렁쌈밥"
 date: 2026-11-15 08:15:27 +0900
 categories: [전현무계획]
+noindex: true
+sitemap: false
 tags: [전현무계획]
 image:
   path: /assets/img/posts/thumb-jeon-plan4-20-songrim-ssambap-20261115-v1.png

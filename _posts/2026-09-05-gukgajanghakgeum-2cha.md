@@ -2,6 +2,7 @@
 title: "[정부지원금] 2026학년도 2학기 국가장학금 2차 신청, 9월 9일 오후 6시에 끝나요"
 date: 2026-09-05 10:05:00 +0900
 categories: [정부지원금]
+apply_end: 2026-09-09
 tags: [정부지원금]
 image:
   path: /assets/img/posts/thumb-gukgajanghakgeum-2cha-photo-v2-clean-20261002.png

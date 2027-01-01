@@ -2,6 +2,7 @@
 title: "[정부지원금] 2026 문화누리카드 연 15만 원, 신청은 11월 30일까지예요"
 date: 2026-09-06 10:00:00 +0900
 categories: [정부지원금]
+apply_end: 2026-11-30
 tags: [정부지원금]
 image:
   path: /assets/img/posts/thumb-munhwa-nuri-card-2026-clean-20261002.png

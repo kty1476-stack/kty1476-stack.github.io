@@ -3,6 +3,8 @@ layout: "post"
 title: "[생활의달인] 간짜장과 케첩 탕수육의 조합, 인천 홍성각"
 date: "2026-10-21 08:54:53 +0900"
 categories: ["생활의달인"]
+noindex: true
+sitemap: false
 tags: ["생활의달인"]
 image: {"path": "/assets/img/posts/thumb-lifemaster-1051-hongseonggak-20261021-v1.png", "alt": "달걀과 오이를 올린 면과 진한 간짜장 소스"}
 ---

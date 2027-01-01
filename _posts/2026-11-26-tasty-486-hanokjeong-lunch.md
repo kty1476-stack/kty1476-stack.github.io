@@ -3,6 +3,8 @@ layout: post
 title: "[맛있는녀석들] 구운 갈비로 차린 점심, 서울 답십리 한옥정"
 date: 2026-11-26 08:27:46 +0900
 categories: [맛있는녀석들]
+noindex: true
+sitemap: false
 tags: [맛있는녀석들]
 image:
   path: /assets/img/posts/thumb-tasty-486-hanokjeong-lunch-20261126-v1.png

@@ -3,6 +3,8 @@ layout: post
 title: "[전현무계획] 복불고기와 맑은탕을 함께 고르는 식사, 대구 신원복어"
 date: 2026-11-10 08:40:49 +0900
 categories: [전현무계획]
+noindex: true
+sitemap: false
 tags: [전현무계획]
 image:
   path: /assets/img/posts/thumb-jeonhyunmoo2-32-sinwon-puffer-20261110-v1.png

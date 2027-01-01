@@ -3,6 +3,8 @@ layout: post
 title: "[맛있는녀석들] 한우 모둠과 양지물회, 수원 황금송아지"
 date: 2026-11-20 08:08:15 +0900
 categories: [맛있는녀석들]
+noindex: true
+sitemap: false
 tags: [맛있는녀석들]
 image:
   path: /assets/img/posts/thumb-tasty-490-hwanggeum-songaji-suwon-20261120-v1.png

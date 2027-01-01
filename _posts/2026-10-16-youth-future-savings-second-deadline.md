@@ -3,6 +3,7 @@ layout: "post"
 title: "[정부지원금] 청년미래적금 2차 신청, 10월 16일 오후 6시 30분 마감"
 date: "2026-10-16 08:37:02 +0900"
 categories: ["정부지원금"]
+apply_end: 2026-10-16
 tags: ["정부지원금"]
 image: {"path": "/assets/img/posts/thumb-youth-future-savings-second-deadline-20261016.png", "alt": "청년미래적금 2차 신청 마감 안내"}
 ---

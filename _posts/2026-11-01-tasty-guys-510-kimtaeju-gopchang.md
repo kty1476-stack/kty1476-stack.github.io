@@ -3,6 +3,8 @@ layout: "post"
 title: "[맛있는녀석들] 김치와 함께 끓이는 곱창전골, 구미 김태주선산곱창 구미본점"
 date: "2026-11-01 08:10:39 +0900"
 categories: ["맛있는녀석들"]
+noindex: true
+sitemap: false
 tags: ["맛있는녀석들"]
 image: {"path": "/assets/img/posts/thumb-tasty-guys-510-kimtaeju-gopchang-20261101-v1.png", "alt": "김치와 채소를 넣어 끓이는 붉은 곱창전골"}
 ---

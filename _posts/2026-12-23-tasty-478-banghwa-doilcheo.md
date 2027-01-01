@@ -3,6 +3,8 @@ layout: post
 title: "[맛있는녀석들] 양궁 대표팀과 나눈 삼선짬뽕과 탕수육, 서울 방화동 도일처"
 date: 2026-12-23 08:10:43 +0900
 categories: [맛있는녀석들]
+noindex: true
+sitemap: false
 tags: [맛있는녀석들]
 image:
   path: /assets/img/posts/thumb-tasty-478-banghwa-doilcheo-20261223-v1.png

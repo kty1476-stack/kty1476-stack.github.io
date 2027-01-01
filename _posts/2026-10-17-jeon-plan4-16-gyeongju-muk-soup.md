@@ -3,6 +3,8 @@ layout: "post"
 title: "[전현무계획] 따뜻한 묵해장국으로 만나는 한 끼, 경북 경주 경주해장국"
 date: "2026-10-17 08:10:09 +0900"
 categories: ["전현무계획"]
+noindex: true
+sitemap: false
 tags: ["전현무계획"]
 image: {"path": "/assets/img/posts/thumb-jeon-plan4-16-gyeongju-muk-soup-20261017-v1.png", "alt": "묵과 콩나물이 담긴 따뜻한 묵해장국"}
 ---

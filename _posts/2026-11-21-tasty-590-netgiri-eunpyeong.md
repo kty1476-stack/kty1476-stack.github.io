@@ -3,6 +3,8 @@ layout: post
 title: "[맛있는녀석들] 콩나물국밥 한 그릇, 서울 은평구 넷길이"
 date: 2026-11-21 08:09:38 +0900
 categories: [맛있는녀석들]
+noindex: true
+sitemap: false
 tags: [맛있는녀석들]
 image:
   path: /assets/img/posts/thumb-tasty-590-netgiri-eunpyeong-20261121-v1.png

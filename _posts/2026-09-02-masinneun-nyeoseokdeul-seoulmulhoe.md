@@ -2,6 +2,8 @@
 title: "[맛있는 녀석들] 물 없이 즐기는 포항식 물회, 삼성역 서울물회"
 date: 2026-09-02 10:20:00 +0900
 categories: [맛있는녀석들]
+noindex: true
+sitemap: false
 tags: [맛있는녀석들]
 image:
   path: /assets/img/posts/thumb-seoulmulhoe-photo-v2-clean-20261002.png

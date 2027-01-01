@@ -3,6 +3,8 @@ layout: post
 title: "[전현무계획] 두 번 졸인 갈치와 센 불에 볶은 오징어, 강릉 정화식당"
 date: 2026-12-21 08:05:19 +0900
 categories: [전현무계획]
+noindex: true
+sitemap: false
 tags: [전현무계획]
 image:
   path: /assets/img/posts/thumb-jeonplan4-23-gangneung-jeonghwa-20261221-v1.png

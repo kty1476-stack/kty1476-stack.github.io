@@ -3,6 +3,8 @@ layout: post
 title: "[전현무계획] 나물 보리밥에 지리산 흑돼지 구이, 남양주 봉래식당"
 date: 2026-12-26 11:46:47 +0900
 categories: [전현무계획]
+noindex: true
+sitemap: false
 tags: [전현무계획]
 image:
   path: /assets/img/posts/thumb-mbn5-2-namyangju-bongrae-20261226-v1.png

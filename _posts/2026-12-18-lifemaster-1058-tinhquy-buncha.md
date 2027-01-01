@@ -3,6 +3,8 @@ layout: post
 title: "[생활의달인] 그린망고를 더한 숯불 분짜와 쌀국수, 서울 신사동 띤꾸이"
 date: 2026-12-18 08:06:22 +0900
 categories: [생활의달인]
+noindex: true
+sitemap: false
 tags: [생활의달인]
 image:
   path: /assets/img/posts/thumb-lifemaster-1058-tinhquy-buncha-20261218-v1.png

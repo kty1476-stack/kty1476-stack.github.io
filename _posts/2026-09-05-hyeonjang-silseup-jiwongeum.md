@@ -2,6 +2,7 @@
 title: "[정부지원금] 2026 현장실습 지원금 본신청 시작, 직업계고 3학년 최대 360만 원"
 date: 2026-09-05 18:42:00 +0900
 categories: [정부지원금]
+apply_end: 2027-02-25
 tags: [정부지원금]
 image:
   path: /assets/img/posts/thumb-hyeonjang-silseup-jiwongeum-clean-20261002.png

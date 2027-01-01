@@ -3,6 +3,7 @@ layout: post
 title: "[정부지원금] 국가무형유산 전승자 암 치료비 지원, 11월 24일까지 신청"
 date: 2026-11-13 09:25:43 +0900
 categories: [정부지원금]
+apply_end: 2026-11-24
 tags: [정부지원금]
 image:
   path: /assets/img/posts/thumb-heritage-transmitters-cancer-care-2026-20261113-v1.png

@@ -3,6 +3,8 @@ layout: "post"
 title: "[맛있는녀석들] 물과 비빔 사이에서 고르는 한 끼, 서울 은평 둔내막국수 북한산본점"
 date: "2026-10-29 08:17:47 +0900"
 categories: ["맛있는녀석들"]
+noindex: true
+sitemap: false
 tags: ["맛있는녀석들"]
 image: {"path": "/assets/img/posts/thumb-tasty-guys-513-dunnae-makguksu-20261029-v1.png", "alt": "메밀막국수와 노릇한 감자전을 함께 차린 식탁"}
 ---

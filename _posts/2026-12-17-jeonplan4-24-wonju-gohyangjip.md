@@ -3,6 +3,8 @@ layout: post
 title: "[전현무계획] 들기름에 구운 손두부와 새우젓 전골, 원주 고향집"
 date: 2026-12-17 13:28:30 +0900
 categories: [전현무계획]
+noindex: true
+sitemap: false
 tags: [전현무계획]
 image:
   path: /assets/img/posts/thumb-jeonplan4-24-wonju-gohyangjip-20261217-v1.png

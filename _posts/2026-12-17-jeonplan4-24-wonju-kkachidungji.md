@@ -3,6 +3,8 @@ layout: post
 title: "[전현무계획] 알과 이리 사이에 해산물을 담은 알탕, 원주 까치둥지"
 date: 2026-12-17 13:28:30 +0900
 categories: [전현무계획]
+noindex: true
+sitemap: false
 tags: [전현무계획]
 image:
   path: /assets/img/posts/thumb-jeonplan4-24-wonju-kkachidungji-20261217-v1.png

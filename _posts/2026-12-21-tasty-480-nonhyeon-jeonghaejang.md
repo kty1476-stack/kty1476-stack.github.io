@@ -3,6 +3,8 @@ layout: post
 title: "[맛있는녀석들] 해장국집에서 뼈구이를 주문하는 이유, 서울 뼈다구집정해장"
 date: 2026-12-21 08:05:19 +0900
 categories: [맛있는녀석들]
+noindex: true
+sitemap: false
 tags: [맛있는녀석들]
 image:
   path: /assets/img/posts/thumb-tasty-480-nonhyeon-jeonghaejang-20261221-v1.png

@@ -3,6 +3,8 @@ layout: post
 title: "[맛있는녀석들] 삼겹살과 목살의 선택, 서울 목동 마장동김씨 목동직영점"
 date: 2026-11-16 08:08:37 +0900
 categories: [맛있는녀석들]
+noindex: true
+sitemap: false
 tags: [맛있는녀석들]
 image:
   path: /assets/img/posts/thumb-tasty-493-majang-kim-mokdong-20261116-v1.png

@@ -3,6 +3,8 @@ layout: "post"
 title: "[전현무계획] 꿩냉면과 왕만두를 함께, 대전 유성 숯골원냉면"
 date: "2026-10-26 08:11:13 +0900"
 categories: ["전현무계획"]
+noindex: true
+sitemap: false
 tags: ["전현무계획"]
 image: {"path": "/assets/img/posts/thumb-jeon-plan4-1-sutgol-naengmyeon-20261026-v1.png", "alt": "맑은 국물의 냉면과 접시에 담은 왕만두"}
 ---

@@ -3,6 +3,7 @@ layout: "post"
 title: "[정부지원금] 여성청소년 생리용품 바우처, 연 16만8천 원 신청 안내"
 date: "2026-10-27 08:39:50 +0900"
 categories: ["정부지원금"]
+apply_end: 2026-12-24
 tags: ["정부지원금"]
 image: {"path": "/assets/img/posts/thumb-youth-menstrual-products-voucher-2026-20261027-v1.png", "alt": "생리용품과 파우치, 바우처 카드를 표현한 이미지"}
 ---

@@ -3,6 +3,8 @@ layout: post
 title: "[맛있는 녀석들] 기본맛과 매운맛으로 고르는 소꼬리찜, 서울 논현동 소제이 서울본점"
 date: 2026-11-10 08:40:49 +0900
 categories: [맛있는녀석들]
+noindex: true
+sitemap: false
 tags: [맛있는녀석들]
 image:
   path: /assets/img/posts/thumb-tasty-guys-499-soje-seoul-20261110-v1.png

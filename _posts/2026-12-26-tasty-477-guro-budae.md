@@ -3,6 +3,8 @@ layout: post
 title: "[맛있는녀석들] 햄과 소시지를 골라 먹는 송탄부대찌개, 서울 구로 부대찌개대사관 구로디지털본점"
 date: 2026-12-26 11:46:47 +0900
 categories: [맛있는녀석들]
+noindex: true
+sitemap: false
 tags: [맛있는녀석들]
 image:
   path: /assets/img/posts/thumb-tasty-477-guro-budae-20261226-v1.png

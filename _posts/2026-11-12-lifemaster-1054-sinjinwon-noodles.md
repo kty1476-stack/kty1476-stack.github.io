@@ -3,6 +3,8 @@ layout: post
 title: "[생활의달인] 수타 짜장으로 살펴보는 동네 중식당, 서울 보문동 신진원"
 date: 2026-11-12 09:00:32 +0900
 categories: [생활의달인]
+noindex: true
+sitemap: false
 tags: [생활의달인]
 image:
   path: /assets/img/posts/thumb-lifemaster-1054-sinjinwon-noodles-20261112-v1.png

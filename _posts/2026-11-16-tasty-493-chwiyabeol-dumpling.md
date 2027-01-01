@@ -3,6 +3,8 @@ layout: post
 title: "[맛있는녀석들] 만두전골로 나누는 한 끼, 서울 인사동 취야벌국시"
 date: 2026-11-16 08:08:37 +0900
 categories: [맛있는녀석들]
+noindex: true
+sitemap: false
 tags: [맛있는녀석들]
 image:
   path: /assets/img/posts/thumb-tasty-493-chwiyabeol-dumpling-20261116-v1.png

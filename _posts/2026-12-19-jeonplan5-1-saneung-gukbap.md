@@ -3,6 +3,8 @@ layout: post
 title: "[전현무계획] 소머리국밥과 소수육을 한 상에, 남양주 사능우리식당"
 date: 2026-12-19 08:06:17 +0900
 categories: [전현무계획]
+noindex: true
+sitemap: false
 tags: [전현무계획]
 image:
   path: /assets/img/posts/thumb-jeonplan5-1-saneung-gukbap-20261219-v1.png

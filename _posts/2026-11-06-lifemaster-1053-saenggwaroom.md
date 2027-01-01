@@ -3,6 +3,8 @@ layout: "post"
 title: "[생활의달인] 과일과 크림의 조합을 살펴볼 찹쌀떡, 안양 생과룸"
 date: "2026-11-06 08:12:20 +0900"
 categories: ["생활의달인"]
+noindex: true
+sitemap: false
 tags: ["생활의달인"]
 image: {"path": "/assets/img/posts/thumb-lifemaster-1053-saenggwaroom-20261106-v1.png", "alt": "무화과와 망고 등 과일 속을 표현한 찹쌀떡 이미지"}
 ---

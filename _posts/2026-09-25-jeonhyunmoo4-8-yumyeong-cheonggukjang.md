@@ -3,6 +3,8 @@ layout: "post"
 title: "[전현무계획] 청국장과 버섯볶음이 놓인 밥상, 양주 유명식당"
 date: "2026-09-25 08:16:54 +0900"
 categories: ["전현무계획"]
+noindex: true
+sitemap: false
 tags: ["전현무계획"]
 image: {"path": "/assets/img/posts/thumb-jeonhyunmoo4-8-yumyeong-cheonggukjang-20260925-clean-20261002.png", "alt": "[전현무계획] 청국장과 버섯볶음이 놓인 밥상, 양주 유명식당 — 실제 매장·기관 사진이 아닌 메뉴·주제 예시"}
 ---

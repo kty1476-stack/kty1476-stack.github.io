@@ -3,6 +3,8 @@ layout: "post"
 title: "[전현무계획] 탕수육과 야끼우동을 함께 고르는 식사, 대구 덕성반점"
 date: "2026-11-06 08:12:20 +0900"
 categories: ["전현무계획"]
+noindex: true
+sitemap: false
 tags: ["전현무계획"]
 image: {"path": "/assets/img/posts/thumb-jeonhyunmoo2-33-deokseong-20261106-v1.png", "alt": "탕수육과 매콤한 볶음면을 함께 차린 음식 이미지"}
 ---

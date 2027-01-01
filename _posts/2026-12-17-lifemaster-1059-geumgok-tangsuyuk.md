@@ -3,6 +3,8 @@ layout: post
 title: "[생활의달인] 생강 향을 살린 옛날 탕수육, 파주 금곡반점"
 date: 2026-12-17 13:28:30 +0900
 categories: [생활의달인]
+noindex: true
+sitemap: false
 tags: [생활의달인]
 image:
   path: /assets/img/posts/thumb-lifemaster-1059-geumgok-tangsuyuk-20261217-v1.png

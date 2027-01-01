@@ -3,6 +3,8 @@ layout: post
 title: "[생활의달인] 페이스트리 결을 살린 에그타르트, 서울 종로 하티하티하우스"
 date: 2026-12-22 08:13:59 +0900
 categories: [생활의달인]
+noindex: true
+sitemap: false
 tags: [생활의달인]
 image:
   path: /assets/img/posts/thumb-lifemaster-1060-hatihati-house-20261222-v1.png

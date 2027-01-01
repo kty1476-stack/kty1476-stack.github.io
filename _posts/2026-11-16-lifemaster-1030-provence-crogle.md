@@ -3,6 +3,8 @@ layout: post
 title: "[생활의달인] 동그란 크로글의 결, 대구 북구 프로방스.p"
 date: 2026-11-16 08:08:37 +0900
 categories: [생활의달인]
+noindex: true
+sitemap: false
 tags: [생활의달인]
 image:
   path: /assets/img/posts/thumb-lifemaster-1030-provence-crogle-20261116-v1.png

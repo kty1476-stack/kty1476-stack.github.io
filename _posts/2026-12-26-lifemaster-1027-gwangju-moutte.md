@@ -3,6 +3,8 @@ layout: post
 title: "[생활의달인] 소금빵을 찾아갈 때 확인할 새 주소, 광주 무뜨"
 date: 2026-12-26 11:46:47 +0900
 categories: [생활의달인]
+noindex: true
+sitemap: false
 tags: [생활의달인]
 image:
   path: /assets/img/posts/thumb-lifemaster-1027-gwangju-moutte-20261226-v1.png

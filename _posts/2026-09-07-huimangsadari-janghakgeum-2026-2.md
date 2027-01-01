@@ -2,6 +2,7 @@
 title: "[정부지원금] 희망사다리Ⅰ유형 장학금, 2026년 2학기 9월 18일 신청 마감"
 date: 2026-09-07 11:24:00 +0900
 categories: [정부지원금]
+apply_end: 2026-09-18
 tags: [정부지원금]
 image:
   path: /assets/img/posts/thumb-huimangsadari-2026-2-clean-20261002.png

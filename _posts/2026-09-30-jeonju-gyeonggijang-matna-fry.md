@@ -3,6 +3,8 @@ layout: "post"
 title: "[전현무계획4] 식빵튀김으로 떠나는 간식 산책, 전주 경기장맛나튀김"
 date: "2026-09-30 08:14:09 +0900"
 categories: ["전현무계획"]
+noindex: true
+sitemap: false
 tags: ["전현무계획"]
 image: {"path": "/assets/img/posts/thumb-jeonju-gyeonggijang-matna-fry-20260930-clean-20261002.png", "alt": "[전현무계획4] 식빵튀김으로 떠나는 간식 산책, 전주 경기장맛나튀김 — 실제 매장·기관 사진이 아닌 메뉴·주제 예시"}
 ---

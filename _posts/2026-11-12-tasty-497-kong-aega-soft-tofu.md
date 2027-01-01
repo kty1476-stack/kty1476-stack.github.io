@@ -3,6 +3,8 @@ layout: post
 title: "[맛있는녀석들] 콩의 담백함을 고르는 한 끼, 일산 콩애가 일산본점"
 date: 2026-11-12 09:00:32 +0900
 categories: [맛있는녀석들]
+noindex: true
+sitemap: false
 tags: [맛있는녀석들]
 image:
   path: /assets/img/posts/thumb-tasty-497-kong-aega-soft-tofu-20261112-v1.png

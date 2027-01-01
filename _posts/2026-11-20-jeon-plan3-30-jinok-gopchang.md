@@ -3,6 +3,8 @@ layout: post
 title: "[전현무계획] 양념 대창을 나누는 저녁, 김천 진옥곱창"
 date: 2026-11-20 08:08:15 +0900
 categories: [전현무계획]
+noindex: true
+sitemap: false
 tags: [전현무계획]
 image:
   path: /assets/img/posts/thumb-jeon-plan3-30-jinok-gopchang-20261120-v1.png

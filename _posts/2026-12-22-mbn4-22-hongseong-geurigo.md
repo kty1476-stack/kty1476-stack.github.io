@@ -3,6 +3,8 @@ layout: post
 title: "[전현무계획] 돈가스와 함박을 한 접시에 담은 그리고정식, 홍성 그리고레스토랑"
 date: 2026-12-22 08:13:59 +0900
 categories: [전현무계획]
+noindex: true
+sitemap: false
 tags: [전현무계획]
 image:
   path: /assets/img/posts/thumb-mbn4-22-hongseong-geurigo-20261222-v1.png

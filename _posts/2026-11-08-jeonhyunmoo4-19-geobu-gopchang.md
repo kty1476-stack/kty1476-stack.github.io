@@ -3,6 +3,8 @@ layout: post
 title: "[전현무계획] 생곱창과 특양구이를 함께 살펴보는 저녁, 인천 연수동 거부곱창"
 date: 2026-11-08 08:12:40 +0900
 categories: [전현무계획]
+noindex: true
+sitemap: false
 tags: [전현무계획]
 image:
   path: /assets/img/posts/thumb-jeonhyunmoo4-19-geobu-gopchang-20261108-v1.png

@@ -3,6 +3,8 @@ layout: post
 title: "[맛있는녀석들] 꼬치 대신 한 다리를 통째로 굽는 날, 서울 용산양꼬치"
 date: 2026-12-19 08:06:17 +0900
 categories: [맛있는녀석들]
+noindex: true
+sitemap: false
 tags: [맛있는녀석들]
 image:
   path: /assets/img/posts/thumb-tasty-484-yongsan-lamb-20261219-v1.png

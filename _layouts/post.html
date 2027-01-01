@@ -134,6 +134,17 @@ script_includes:
   {% endif %}
 
   <div class="content">
+    {% if page.categories contains '정부지원금' %}
+      {% assign written_year = page.date | date: '%Y' %}
+      {% assign build_year = site.time | date: '%Y' %}
+      {% assign today_num = site.time | date: '%Y%m%d' | plus: 0 %}
+      {% if page.apply_end %}{% assign end_num = page.apply_end | date: '%Y%m%d' | plus: 0 %}{% else %}{% assign end_num = 99999999 %}{% endif %}
+      {% if end_num < today_num %}
+        <blockquote class="prompt-warning"><p><strong>이 글에서 안내한 신청은 {{ page.apply_end | date: '%Y년 %-m월 %-d일' }}에 마감됐습니다.</strong> 다음 접수를 준비할 때 참고용으로 봐 주시고, 새 일정은 담당 기관 공고를 확인해 주세요.</p></blockquote>
+      {% elsif written_year != build_year %}
+        <blockquote class="prompt-info"><p>{{ page.date | date: '%Y년 %-m월 %-d일' }}에 확인한 내용입니다. 해가 바뀌면 금액과 자격 기준이 달라질 수 있으니 신청 전에 담당 기관의 최신 안내를 확인해 주세요.</p></blockquote>
+      {% endif %}
+    {% endif %}
     {{ content }}
   </div>
 

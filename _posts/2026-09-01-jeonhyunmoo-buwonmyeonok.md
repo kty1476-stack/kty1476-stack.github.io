@@ -2,6 +2,8 @@
 title: "[전현무계획] 노포의 손맛에 반하다, 남대문시장 부원면옥"
 date: 2026-09-01 11:00:00 +0900
 categories: [전현무계획]
+noindex: true
+sitemap: false
 tags: [전현무계획]
 image:
   path: /assets/img/posts/thumb-bindaetteok-photo-v2-clean-20261002.png

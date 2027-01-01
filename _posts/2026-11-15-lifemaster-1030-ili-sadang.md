@@ -3,6 +3,8 @@ layout: post
 title: "[생활의달인] 크루아상의 발효와 결, 서울 남현동 일이사당"
 date: 2026-11-15 08:15:27 +0900
 categories: [생활의달인]
+noindex: true
+sitemap: false
 tags: [생활의달인]
 image:
   path: /assets/img/posts/thumb-lifemaster-1030-ili-sadang-20261115-v1.png

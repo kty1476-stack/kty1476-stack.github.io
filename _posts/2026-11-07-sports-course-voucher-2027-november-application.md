@@ -3,6 +3,7 @@ layout: "post"
 title: "[정부지원금] 2027년 스포츠강좌이용권, 11월 9일부터 수강료 지원 신청"
 date: "2026-11-07 08:09:49 +0900"
 categories: ["정부지원금"]
+apply_end: 2026-11-27
 tags: ["정부지원금"]
 image: {"path": "/assets/img/posts/thumb-sports-course-voucher-2027-november-application-20261107-v1.png", "alt": "체육관에 놓인 운동화와 공, 스포츠강좌이용권 신청 안내"}
 ---

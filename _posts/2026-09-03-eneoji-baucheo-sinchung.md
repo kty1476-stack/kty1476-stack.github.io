@@ -2,6 +2,7 @@
 title: "[정부지원금] 에너지바우처 하절기 사용 9월 30일 종료, 신청은 12월 31일까지 열려 있어요"
 date: 2026-09-03 10:00:00 +0900
 categories: [정부지원금]
+apply_end: 2026-12-31
 tags: [정부지원금]
 image:
   path: /assets/img/posts/thumb-eneoji-baucheo-photo-v2-clean-20261002.png

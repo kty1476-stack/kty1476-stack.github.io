@@ -3,6 +3,8 @@ layout: post
 title: "[전현무계획] 돌판 생오리구이부터 말아 내는 누룽지까지, 남양주 약수촌"
 date: 2026-12-20 08:07:46 +0900
 categories: [전현무계획]
+noindex: true
+sitemap: false
 tags: [전현무계획]
 image:
   path: /assets/img/posts/thumb-jeonplan5-1-jinjeop-yaksuchon-20261220-v1.png

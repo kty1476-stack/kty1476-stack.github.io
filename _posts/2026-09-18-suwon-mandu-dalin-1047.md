@@ -3,6 +3,8 @@ layout: "post"
 title: "[생활의 달인] 군만두의 정석을 찾아, 경기 수원 수원만두"
 date: "2026-09-18 08:44:56 +0900"
 categories: ["생활의달인"]
+noindex: true
+sitemap: false
 tags: ["생활의달인"]
 image: {"path": "/assets/img/posts/thumb-suwon-mandu-dalin-1047-20260918-clean-20261002.png", "alt": "[생활의 달인] 군만두의 정석을 찾아, 경기 수원 수원만두 — 실제 매장 사진이 아닌 메뉴·주제 예시"}
 summary: "생활의 달인 1047회 군만두의 정석으로 소개된 수원만두. 공식 방송협조 명단과 공개 메뉴를 확인했어요."

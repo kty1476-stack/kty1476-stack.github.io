@@ -3,6 +3,8 @@ layout: "post"
 title: "[생활의달인] 바게트로 고르는 한 끼, 서울 성내동 율베이커리"
 date: "2026-11-03 08:13:52 +0900"
 categories: ["생활의달인"]
+noindex: true
+sitemap: false
 tags: ["생활의달인"]
 image: {"path": "/assets/img/posts/thumb-lifemaster-1036-yul-bakery-baguette-20261103-v1.png", "alt": "노릇한 바게트와 기공이 드러나는 잘린 빵"}
 ---

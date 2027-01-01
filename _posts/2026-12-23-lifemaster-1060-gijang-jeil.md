@@ -3,6 +3,8 @@ layout: post
 title: "[생활의달인] 찐 뒤 말려 튀기는 군만두, 부산 기장 제일분식"
 date: 2026-12-23 08:10:43 +0900
 categories: [생활의달인]
+noindex: true
+sitemap: false
 tags: [생활의달인]
 image:
   path: /assets/img/posts/thumb-lifemaster-1060-gijang-jeil-20261223-v1.png

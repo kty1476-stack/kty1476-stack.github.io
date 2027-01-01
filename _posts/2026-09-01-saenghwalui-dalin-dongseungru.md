@@ -2,6 +2,8 @@
 title: "[생활의 달인] 육즙 가득 인생만두, 원주 동승루 군만두 달인"
 date: 2026-09-01 18:00:00 +0900
 categories: [생활의달인]
+noindex: true
+sitemap: false
 tags: [생활의달인]
 image:
   path: /assets/img/posts/thumb-mandu-photo-v2-clean-20261002.png

@@ -3,6 +3,8 @@ layout: "post"
 title: "[생활의 달인] 하단에서 물밀면과 비빔밀면을 고른다면, 부산 원조가야밀면"
 date: "2026-11-07 08:09:49 +0900"
 categories: ["생활의달인"]
+noindex: true
+sitemap: false
 tags: ["생활의달인"]
 image: {"path": "/assets/img/posts/thumb-lifemaster-1032-wonjo-gaya-milmyeon-20261107-v1.png", "alt": "오이와 달걀을 얹어 차가운 육수에 담은 부산 물밀면"}
 ---

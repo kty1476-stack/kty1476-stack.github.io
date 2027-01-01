@@ -1,3 +1,11 @@
 <!-- Google AdSense -->
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-3070022127423323"
      crossorigin="anonymous"></script>
+{% if page.layout == 'tag' or page.layout == 'tags' or page.type == 'tag' %}
+<!-- 태그 페이지는 카테고리 페이지와 목록이 같아 색인에서 제외 -->
+<meta name="robots" content="noindex,follow">
+{% endif %}
+{% if page.noindex %}
+<!-- 내용을 보강할 때까지 검색 색인에서 제외. 되돌리려면 글 머리의 noindex, sitemap 두 줄을 지울 것 -->
+<meta name="robots" content="noindex,follow">
+{% endif %}

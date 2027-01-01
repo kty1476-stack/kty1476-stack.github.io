@@ -3,6 +3,8 @@ layout: "post"
 title: "[맛있는 녀석들] 국물과 함께 익혀 먹는 갈비, 서울 회현 대박물갈비"
 date: "2026-11-04 08:48:55 +0900"
 categories: ["맛있는녀석들"]
+noindex: true
+sitemap: false
 tags: ["맛있는녀석들"]
 image: {"path": "/assets/img/posts/thumb-tasty-guys-507-daebak-mulgalbi-20261104-v1.png", "alt": "콩나물과 갈비가 담긴 붉은 물갈비 전골"}
 ---

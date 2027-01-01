@@ -3,6 +3,8 @@ layout: post
 title: "[전현무계획] 아욱국 백반 한 상, 보령 인정식당"
 date: 2026-11-21 08:09:38 +0900
 categories: [전현무계획]
+noindex: true
+sitemap: false
 tags: [전현무계획]
 image:
   path: /assets/img/posts/thumb-jeon-plan4-21-injeong-aukguk-20261121-v1.png

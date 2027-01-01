@@ -3,6 +3,8 @@ layout: post
 title: "[전현무계획] 만두와 요리로 고르는 식사, 서울 은평구 마마수제만두"
 date: 2026-11-15 08:15:27 +0900
 categories: [전현무계획]
+noindex: true
+sitemap: false
 tags: [전현무계획]
 image:
   path: /assets/img/posts/thumb-jeon-plan4-20-mama-dumplings-20261115-v1.png

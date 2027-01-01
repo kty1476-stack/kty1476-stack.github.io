@@ -3,6 +3,7 @@ layout: post
 title: "[정부지원금] 2027학년도 1학기 국가장학금 1차 신청과 바뀌는 지원구간"
 date: 2026-11-24 08:13:08 +0900
 categories: [정부지원금]
+apply_end: 2027-01-07
 tags: [정부지원금]
 image:
   path: /assets/img/posts/thumb-national-scholarship-2027-first-application-20261124-v1.png

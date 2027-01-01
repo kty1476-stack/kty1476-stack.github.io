@@ -3,6 +3,8 @@ layout: post
 title: "[생활의달인] 계화꽃차를 반죽에 넣고 두 번 튀긴 대만 도넛, 서울 오도넛 한남점"
 date: 2026-12-18 08:06:22 +0900
 categories: [생활의달인]
+noindex: true
+sitemap: false
 tags: [생활의달인]
 image:
   path: /assets/img/posts/thumb-lifemaster-1058-odonuts-hannam-20261218-v1.png

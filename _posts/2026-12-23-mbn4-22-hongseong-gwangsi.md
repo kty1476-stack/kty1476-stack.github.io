@@ -3,6 +3,8 @@ layout: post
 title: "[전현무계획] 두툼하게 손으로 썬 차돌박이, 홍성 광시정육점식당"
 date: 2026-12-23 08:10:43 +0900
 categories: [전현무계획]
+noindex: true
+sitemap: false
 tags: [전현무계획]
 image:
   path: /assets/img/posts/thumb-mbn4-22-hongseong-gwangsi-20261223-v1.png

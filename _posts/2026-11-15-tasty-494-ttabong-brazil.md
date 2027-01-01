@@ -3,6 +3,8 @@ layout: post
 title: "[맛있는녀석들] 슈하스코로 나누는 한 끼, 서울 이태원 따봉브라질"
 date: 2026-11-15 08:15:27 +0900
 categories: [맛있는녀석들]
+noindex: true
+sitemap: false
 tags: [맛있는녀석들]
 image:
   path: /assets/img/posts/thumb-tasty-494-ttabong-brazil-20261115-v1.png

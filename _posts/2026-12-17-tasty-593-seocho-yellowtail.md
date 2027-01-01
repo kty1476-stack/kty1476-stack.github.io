@@ -3,6 +3,8 @@ layout: post
 title: "[맛있는녀석들] 겨울 방어회를 부위별로, 서울 서초 노량진형제상회 서초점"
 date: 2026-12-17 13:28:30 +0900
 categories: [맛있는녀석들]
+noindex: true
+sitemap: false
 tags: [맛있는녀석들]
 image:
   path: /assets/img/posts/thumb-tasty-593-seocho-yellowtail-20261217-v1.png

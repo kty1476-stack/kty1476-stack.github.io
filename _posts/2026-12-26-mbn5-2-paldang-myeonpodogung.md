@@ -3,6 +3,8 @@ layout: post
 title: "[전현무계획] 꽈배기와 찐빵을 고르는 팔당 간식집, 남양주 면포도궁 팔당본점"
 date: 2026-12-26 11:46:47 +0900
 categories: [전현무계획]
+noindex: true
+sitemap: false
 tags: [전현무계획]
 image:
   path: /assets/img/posts/thumb-mbn5-2-paldang-myeonpodogung-20261226-v1.png

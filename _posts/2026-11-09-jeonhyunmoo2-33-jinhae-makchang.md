@@ -3,6 +3,8 @@ layout: post
 title: "[전현무계획] 막창과 절창을 비교해 고르는 저녁, 대구 진해숯불막창"
 date: 2026-11-09 08:10:18 +0900
 categories: [전현무계획]
+noindex: true
+sitemap: false
 tags: [전현무계획]
 image:
   path: /assets/img/posts/thumb-jeonhyunmoo2-33-jinhae-makchang-20261109-v1.png

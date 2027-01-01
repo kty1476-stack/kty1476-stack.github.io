@@ -3,6 +3,8 @@ layout: post
 title: "[전현무계획] 숯불 소양구이와 미리 주문하는 특양탕, 원주 시골집"
 date: 2026-12-18 08:06:22 +0900
 categories: [전현무계획]
+noindex: true
+sitemap: false
 tags: [전현무계획]
 image:
   path: /assets/img/posts/thumb-jeonplan4-24-wonju-sigoljip-20261218-v1.png

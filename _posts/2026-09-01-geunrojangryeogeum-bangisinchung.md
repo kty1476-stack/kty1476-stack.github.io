@@ -2,6 +2,7 @@
 title: "[정부지원금] 근로장려금 반기신청 9월 15일 마감, 대상이라면 꼭 확인하세요"
 date: 2026-09-01 20:00:00 +0900
 categories: [정부지원금]
+apply_end: 2026-09-15
 tags: [정부지원금]
 image:
   path: /assets/img/posts/thumb-geunrojangryeogeum-photo-v2-clean-20261002.png
